@@ -11,6 +11,8 @@ Hanteer voor nu ongeveer een halve centimeter, dat de boot boven de grond komt.
 Het totale gewicht plus luidspreker zal ongeveer 60 kilo zijn. Dat betekent dus per poot 30 kilo. Maar het zwaartepunt zit vlak bij de voorkant. Dat betekent dat de achterzijde van de poot een stuk minder massa heeft. Maak een afschatting van wat ongeveer de massa zal zijn die op het achterwiel terechtkomt. Dit betekent dus ook de oppervlakte van het regufoam.
 
 De boot klemt het H-profiel niet aan de zijkanten, maar op de binnenkant van de H.
+- Achter, bij het wiel: Regufoam onder het inzetstuk, tegen de binnenkant van het H-profiel.
+- Voor, verder in het profiel: Regufoam boven het inzetstuk, tegen de binnenkant van het H-profiel.
 
 de afstand van de vloer tot het montagevlak wanneer het wiel rechtop staat is 6,5cm
 
